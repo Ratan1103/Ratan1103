@@ -9,7 +9,7 @@
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanjayratan665@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ratansanjay10)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ratan_1012)
-[![Portfolio](https://img.shields.io/badge/InterviewAI-Live_Project-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://interviewai-5ykz.onrender.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-omega-six-hjt2coqpmi.vercel.app/)
 
 <br/>
 
@@ -23,62 +23,22 @@
 
 <br/>
 
-<table align="center" width="92%" border="0" cellspacing="0" cellpadding="0">
-<tr>
-<td align="center" width="30%" valign="top">
+## 🧑‍💻 About Me
 
-<br/><br/>
+<div align="center">
 
-<img src="https://github.com/Ratan1103.png" width="160px"/>
+| | |
+|:---|:---|
+| 🎓 | **B.E. Computer Science** @ NIE Mysore &nbsp;·&nbsp; CGPA **8.6 / 10** |
+| 💻 | Full-Stack Developer — **React · Django · PostgreSQL · REST APIs** |
+| 🔧 | Strong in **Backend Architecture**, Auth Systems & API Design |
+| 🧠 | Solved **400+ DSA problems** on LeetCode, GFG & CodeNinja |
+| 🚀 | Shipped **3 production-ready apps** including an AI-powered interview platform |
+| 🔐 | **Google Cybersecurity** *(Ongoing)* + **Cisco Networking** Certified |
+| 🌍 | Based in **Mysore, Karnataka, India** |
+| 🎯 | Actively seeking **SDE / Backend / Full-Stack** roles |
 
-<br/><br/>
-
-### Ratan Sanjay
-`Software Developer` · `Mysore 🇮🇳`
-
-<br/>
-
-> *"Code. Build. Ship. Repeat."*
-
-<br/>
-
-</td>
-<td width="5%"></td>
-<td width="65%" valign="middle">
-
-<br/>
-
-👋 &nbsp;Hey! I'm a **Software Developer** passionate about building real-world full-stack applications.
-
-<br/>
-
-🎓 &nbsp;**B.E. Computer Science** @ NIE Mysore &nbsp;|&nbsp; CGPA: **8.6 / 10**
-
-<br/>
-
-💻 &nbsp;I build with **React**, **Django**, **PostgreSQL** & design clean **REST APIs**
-
-<br/>
-
-🧠 &nbsp;**400+ DSA problems** solved across LeetCode, GFG & CodeNinja
-
-<br/>
-
-🔐 &nbsp;**Google Cybersecurity** *(Ongoing)* + **Cisco Networking** Certified
-
-<br/>
-
-🚀 &nbsp;Shipped **3 production apps** — including an AI-powered interview platform
-
-<br/>
-
-🎯 &nbsp;Actively seeking **SDE / Backend / Full-Stack** roles
-
-<br/><br/>
-
-</td>
-</tr>
-</table>
+</div>
 
 <br/>
 
@@ -183,9 +143,9 @@
 
 ### 💼 Open To Work
 
-[![SDE](https://img.shields.io/badge/SDE-Open_To_Work-22c55e?style=for-the-badge&logo=briefcase&logoColor=white)](#)
-[![Backend](https://img.shields.io/badge/Backend_Developer-Open_To_Work-22c55e?style=for-the-badge&logo=server&logoColor=white)](#)
-[![Full Stack](https://img.shields.io/badge/Full--Stack_Developer-Open_To_Work-22c55e?style=for-the-badge&logo=layers&logoColor=white)](#)
+[![SDE](https://img.shields.io/badge/SDE-Open_To_Work-22c55e?style=for-the-badge)](#)
+[![Backend](https://img.shields.io/badge/Backend_Developer-Open_To_Work-22c55e?style=for-the-badge)](#)
+[![Full Stack](https://img.shields.io/badge/Full--Stack_Developer-Open_To_Work-22c55e?style=for-the-badge)](#)
 
 <br/>
 
