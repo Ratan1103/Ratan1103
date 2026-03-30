@@ -91,12 +91,6 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ratan1103&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&cache_seconds=1800" height="170"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ratan1103&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&cache_seconds=1800" height="170"/>
-
-<br/><br/>
-
 <img src="https://streak-stats.demolab.com/?user=Ratan1103&theme=tokyonight-duo&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c9d1d9&dates=c9d1d9" height="170"/>
 
 </div>
